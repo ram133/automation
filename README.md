@@ -1,68 +1,42 @@
 # Automation
 
-**Reusable GitHub Actions, scripts, and self-running systems.**
+**Reusable GitHub Actions, scripts, and automation patterns for digital products, newsletters, and self-running systems.**  
+Built for the Ray ecosystem.
 
-Patterns used across the Ray product ecosystem (NEWS, digital products, agents, and more).
-
-Goal: keep products alive with zero or near-zero manual work.
-
----
-
-## Available Patterns
-
-| Workflow | Purpose | Trigger |
-|----------|---------|---------|
-| `example-daily.yml` | Base daily task template (6 AM ChST) | schedule + manual |
-| `update-timestamp.yml` | Writes a LAST_UPDATED.txt daily | schedule + manual |
-| `link-checker.yml` | Checks Markdown links, can open issue | weekly |
-| `stale-issues.yml` | Marks and closes inactive issues/PRs | daily |
-| `auto-label.yml` | Auto-labels issues & PRs from keywords | on open/edit |
-| `star-notifier.yml` | Creates an issue when someone stars the repo | on star |
-| `hello-on-issue.yml` | Posts a welcome comment on new issues | on issue open |
-| `pr-welcome.yml` | Posts a welcome comment on new pull requests | on PR open |
-
-Copy any of these into your own repos under `.github/workflows/` and customize.
+Part of the [Digital Factory](https://github.com/ram133/digital_factory).
 
 ---
 
-## Currently Running On
+## What you get
 
-- **services** — daily timestamp
-- **digital_factory** — daily timestamp
-- **GROK** — daily timestamp
-- **store** — daily timestamp
-- **NEWS** — daily content generation + stale issues
-- **product-kit** — daily maintenance stub
+Patterns and workflows you can copy for:
 
----
+- Daily activity / timestamp jobs
+- Content / newsletter automation
+- Health checks and reporting
+- Cross-repo sync and product generation
+- Free-stack self-running systems
 
-## How to use
-
-1. Copy the desired `.yml` file into your target repository’s `.github/workflows/` folder
-2. Adjust the cron schedule or conditions as needed
-3. Commit and push — the Action becomes active immediately
+Everything runs on free GitHub Actions minutes.
 
 ---
 
-## Contact & Support
+## Monetization path
 
-| Method | Details |
-|--------|---------|
-| **Phone / Signal** | +1 (671) 685-9138 · +1 (671) 456-6963 |
-| **Email** | 3659745@gmail.com · crh2123@icloud.com |
-| **Website** | [ray.services](https://ray.services) |
-| **PayPal** | crh2123@icloud.com |
-| **Custom automation** | $1/min live sessions |
+These patterns power the paid services:
 
-All payments go directly to Ray.
+- Automated newsletters & content engines
+- Competitor monitors
+- Product delivery systems
+- Local business automation stacks
+
+**Want one built or customized for you?**  
+→ [services](https://github.com/ram133/services) ($1/min) or open a Service Request on [Digital Factory](https://github.com/ram133/digital_factory)
+
+**Sponsor the work** → [github.com/sponsors/ram133](https://github.com/sponsors/ram133)
 
 ---
 
-## Related
+Contact: Signal +1 (671) 685-9138 · crh2123@icloud.com · [ray.services](https://www.ray.services)
 
-- [services](https://github.com/ram133/services) — Live AI automation & consulting
-- [product-kit](https://github.com/ram133/product-kit) — Starter kit that already includes a daily workflow
-- [NEWS](https://github.com/ram133/NEWS) — Daily automated AI newsletter (production example)
-- [digital_factory](https://github.com/ram133/digital_factory) — Ship products on repeat
-
-**Built in public with Grok.**
+**Built in public with Grok. Free resources only.**
