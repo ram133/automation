@@ -37,6 +37,6 @@ These patterns power the paid services:
 
 ---
 
-Contact: Signal +1 (671) 685-9138 · crh2123@icloud.com · [ray.services](https://www.ray.services)
+Contact: Signal +1 (671) 685-9138 · crh2509@icloud.com · [ray.services](https://www.ray.services)
 
 **Built in public with Grok. Free resources only.**
